@@ -1,0 +1,24 @@
+{
+  "name": "shoelution",
+  "version": "1.0.0",
+  "description": "Shoelution: an online marketplace for buying and selling new, and pre-love shoes of any brand, with size profiles, condition grading, and verified sellers.\r Team\r - ‎Name: Nelson Panganiban | GitHub: nelson-panganiban | Role: Product Owner (does not code)\r - Name: Dave Ronald Cabuhat | GitHub: DaveRonaldXY | Role: QA / Scrum Master\r - Name: Joseph Roxas | GitHub: J-Roxas07 | Role: QA / Scrum Master \r - ‎Name: Josephine Mosada | GitHub: peynnn-msd | Role: Frontend Developer\r - Name: Rinwell Jake Salazar | GitHub: rinwell-salazar | Role: Backend ‎Developer",
+  "main": "index.js",
+  "scripts": {
+  "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nelson-panganiban/Shoelution.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nelson-panganiban/Shoelution/issues"
+  },
+  "homepage": "https://github.com/nelson-panganiban/Shoelution#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
