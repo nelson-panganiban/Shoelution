@@ -9,6 +9,17 @@ app.get("/", (req, res) => {
   `);
 });
 
+app.get("/products", (req, res) => {
+  res.send(`
+    <h1>Products</h1>
+    <ol>
+      <li>Nike</li>
+      <li>Converse</li>
+      <li>Adidas</li>
+    </ol>
+  `);
+});
+
 app.listen(PORT, () => {
   console.log("Server running at http://localhost:" + PORT);
 });
