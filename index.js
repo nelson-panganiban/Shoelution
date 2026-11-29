@@ -3,9 +3,12 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get("/", (req, res) => {
-  res.send("<h1>Shoelution</h1><p>Every pair deserves another step.</p>");
+  res.send(`
+    <h1>Shoelution</h1>
+    <p>Hello and welcome! Step into your next favorite pair of shoes.</p>
+  `);
 });
 
 app.listen(PORT, () => {
-  console.log("Shop at http://localhost:" + PORT);
+  console.log("Server running at http://localhost:" + PORT);
 });
